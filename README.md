@@ -1,6 +1,5 @@
 # Artificial Intelligence Assignments Using MATLAB
 
----
 
 ## 📌 Project Overview
 
